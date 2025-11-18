@@ -1,0 +1,104 @@
+body {
+    font-family: "lato", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+
+h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #313fbbff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+button:hover {
+    background: #18269eff;
+    transition: 0.5s ease-in-out;
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+.login-image {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.login-image img {
+    height: 60px;
+}
+
+@media (max-width: 600px) {
+    body {
+        background: #2c3e50;
+        padding: 10px;
+    }
+
+    .login-box {
+        width: 100%;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        padding: 20px;
+    }
+
+    .login-image img {
+        height: 28px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    input {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 13px;
+        padding: 9px;
+    }
+}
